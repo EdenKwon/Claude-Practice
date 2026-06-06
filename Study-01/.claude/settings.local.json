@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import tensorflow; print\\('tensorflow:', tensorflow.__version__\\)\")",
+      "Bash(python -c \"import torch; print\\('torch:', torch.__version__\\)\")",
+      "Bash(python -c \"import sklearn; print\\('sklearn:', sklearn.__version__\\)\")",
+      "Bash(python -c \"import PIL; print\\('PIL:', PIL.__version__\\)\")",
+      "Bash(python -c \"import numpy; print\\('numpy:', numpy.__version__\\)\")",
+      "Bash(python -c \"import tkinter; print\\('tkinter: ok'\\)\")",
+      "PowerShell(python --version; python -c \"import sklearn; print\\('sklearn ok'\\)\" 2>&1; python -c \"import PIL; print\\('PIL ok'\\)\" 2>&1; python -c \"import numpy; print\\('numpy ok'\\)\" 2>&1; python -c \"import tkinter; print\\('tkinter ok'\\)\" 2>&1)",
+      "PowerShell(python -c \"import sklearn; print\\('sklearn ok'\\)\")",
+      "Bash(pip list *)",
+      "Bash(python3 -c \"import sys; print\\(sys.version\\)\")",
+      "Bash(python3 -m pip list)",
+      "PowerShell(pip list *)",
+      "PowerShell(& \"C:\\\\Users\\\\ybinn\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\python.exe\" --version 2>&1)",
+      "PowerShell(py *)",
+      "PowerShell(& \"C:\\\\Python27\\\\python.exe\" --version 2>&1)",
+      "PowerShell(winget install *)",
+      "PowerShell($env:PATH = [System.Environment]::GetEnvironmentVariable\\(\"PATH\", \"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"PATH\", \"User\"\\); python3.12 --version 2>&1)",
+      "PowerShell($env:PATH = [System.Environment]::GetEnvironmentVariable\\(\"PATH\", \"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"PATH\", \"User\"\\); python --version 2>&1)",
+      "PowerShell($env:PATH = [System.Environment]::GetEnvironmentVariable\\(\"PATH\", \"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"PATH\", \"User\"\\); python -m pip install tensorflow pillow numpy --quiet 2>&1)",
+      "PowerShell($env:PATH = [System.Environment]::GetEnvironmentVariable\\(\"PATH\", \"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"PATH\", \"User\"\\); python -c \"import tensorflow as tf; import PIL; import numpy; print\\('tensorflow:', tf.__version__\\); print\\('pillow: ok'\\); print\\('numpy:', numpy.__version__\\)\")",
+      "PowerShell($env:PATH = [System.Environment]::GetEnvironmentVariable\\(\"PATH\", \"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"PATH\", \"User\"\\); Set-Location \"C:\\\\Workspace\\\\Claude-Practice\\\\Study-01\"; python digit_recognizer.py 2>&1)",
+      "PowerShell($env:PATH = [System.Environment]::GetEnvironmentVariable\\(\"PATH\", \"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"PATH\", \"User\"\\); $env:PYTHONIOENCODING = \"utf-8\"; Set-Location \"C:\\\\Workspace\\\\Claude-Practice\\\\Study-01\"; python digit_recognizer.py 2>&1)",
+      "PowerShell(Get-Command *)",
+      "PowerShell(Start-Process \"C:\\\\Workspace\\\\Claude-Practice\\\\Study-01\\\\digit_recognizer_실행.bat\")"
+    ]
+  }
+}
